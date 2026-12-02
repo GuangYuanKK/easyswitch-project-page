@@ -1,5 +1,5 @@
 /* EasySwitch project page. Edit resource URLs here, or set PROJECT_LINKS before this file. */
-window.PROJECT_LINKS = Object.assign({ paper: "", github: "https://github.com/GuangYuanKK/EasySwitch", huggingface: "" }, window.PROJECT_LINKS || {});
+window.PROJECT_LINKS = Object.assign({ paper: "", github: "https://github.com/GuangYuanKK/EasySwitch", huggingface: "https://huggingface.co/datasets/LuckyLiGY/EasySwitch-Bench" }, window.PROJECT_LINKS || {});
 
 (() => {
   "use strict";
