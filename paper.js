@@ -3,7 +3,7 @@ window.PAPER = {
   "shortName": "EasySwitch",
   "authors": [
     {
-      "name": "Guanyuan Li",
+      "name": "Guangyuan Li",
       "affiliations": [
         1,
         3
